@@ -223,4 +223,17 @@ footer .in{display:grid;grid-template-columns:1.6fr 1fr 1fr;gap:40px}footer h2{f
 <div><b>Contact</b><a href="mailto:govind28patel@gmail.com">govind28patel@gmail.com</a><a href="https://www.linkedin.com/in/govind-patel-53023629a/">LinkedIn</a><a href="https://www.behance.net/govindpatel2003">Behance</a></div><div><b>More projects</b><a href="https://govind28patel-bit.github.io/bank-of-baroda/">Bank of Baroda</a><a href="https://govind28patel-bit.github.io/Multi-device-design/">Multi-device car system</a><a href="https://govind28patel-bit.github.io/Govind-UX-Portfolio/">Full portfolio</a></div>
 <p class="e">Cashflow is a portfolio concept by Govind Patel. It is not a real financial service, and Arjun's figures are sample data.</p></div></footer>
 <script src="proto.js"></script><script src="site.js"></script><script type="module" src="scene.js"></script>
+
+<!-- Back to portfolio: change the href below if the portfolio moves -->
+<a class="gp-back" href="https://govind28patel-bit.github.io/Govind-UX-Portfolio/" aria-label="Back to Govind Patel's portfolio"><span class="gp-back-i" aria-hidden="true">&larr;</span><span class="gp-back-t">Back to portfolio</span></a><script id="gp-back-js">(function(){var S='.hero .nv .me';function f(){var b=document.querySelector(".gp-back"),l=document.querySelector(S);if(!b||!l)return;l.style.marginLeft="";var br=b.getBoundingClientRect(),lr=l.getBoundingClientRect(),d=Math.ceil(br.right+12-lr.left);if(d>0&&lr.top<br.bottom&&lr.bottom>br.top)l.style.marginLeft=d+"px";}addEventListener("load",f);addEventListener("resize",f);document.readyState!="loading"?f():addEventListener("DOMContentLoaded",f);setTimeout(f,600);setTimeout(f,2000);})();</script><script id="gp-home-js">(function(){var GH="https://govind28patel-bit.github.io/Govind-UX-Portfolio/";var f=function(){var r=document.referrer||"";document.querySelectorAll('a[href^="'+GH+'"],a[href*="claude.ai/artifact/6uFJiGQndrhcXUYr6CdVBa"]').forEach(function(a){a.href=GH;a.removeAttribute("target");a.addEventListener("click",function(e){if(r.indexOf(GH)===0&&history.length>1){e.preventDefault();history.back();}});});};document.readyState!="loading"?f():document.addEventListener("DOMContentLoaded",f);})();</script>
+<style>
+.gp-back{position:fixed;left:max(16px,env(safe-area-inset-left,0px));top:calc(16px + env(safe-area-inset-top,0px));z-index:9999;display:inline-flex;align-items:center;gap:12px;padding:6px 20px 6px 6px;border-radius:999px;background:#121212;color:#f2f2f3;text-decoration:none;font:500 14px/1 "Outfit",system-ui,-apple-system,"Segoe UI",sans-serif;letter-spacing:-.01em;box-shadow:0 12px 30px -8px rgba(0,0,0,.45),inset 0 0 0 1px rgba(255,255,255,.1);transition:transform .25s,background .25s}
+.gp-back-i{width:34px;height:34px;border-radius:50%;background:#ff5a1f;color:#fff;display:grid;place-items:center;font-size:16px;transition:transform .35s cubic-bezier(.3,1.6,.4,1)}
+.gp-back:hover{transform:translateY(-2px)}
+.gp-back:hover .gp-back-i{transform:translateX(-3px)}
+.gp-back:focus-visible{outline:2px solid #ff5a1f;outline-offset:3px}
+@media (max-width:520px){.gp-back{padding:6px}.gp-back-t{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}}
+@media (min-width:769px) and (max-width:1060px){.gp-back{padding:6px}.gp-back-t{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}}
+@media print{.gp-back{display:none}}
+</style>
 </body></html>
